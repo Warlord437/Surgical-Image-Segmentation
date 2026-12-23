@@ -128,3 +128,7 @@ And for the code itself:
 - Meng et al., [Efficient Image Dehazing with Boundary Constraint and Contextual Regularization](https://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Meng_Efficient_Image_Dehazing_2013_ICCV_paper.pdf), ICCV 2013
 - [Vosk](https://alphacephei.com/vosk/) offline speech recognition
 - [labelme](https://github.com/wkentaro/labelme)
+
+---
+
+Maintained by **Tathagata Saha**, independent AI researcher. [Website](https://personal-website-omega-nine-33.vercel.app) · [GitHub](https://github.com/Warlord437)
